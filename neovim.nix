@@ -33,6 +33,9 @@
       vim.keymap.set('n', '<leader>p', ':bp<CR>', { desc = 'Next buffer', silent = true })
       vim.keymap.set('n', '<leader>e', ':Ex<CR>', { desc = 'Open file explorer', silent = true })
       vim.keymap.set('n', '<leader>h', ':nohlsearch<CR>', { desc = 'Clear search highlights', silent = true })
+
+      -- vim.g.loaded_netrw = 1
+      -- vim.g.loaded_netrwPlugin = 1
     '';
 
   };

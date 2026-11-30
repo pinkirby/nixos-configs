@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ pkgs, inputs, ... }: {
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nixpkgs.config.allowUnfree = true;
 
@@ -17,9 +17,9 @@
   };
 
   environment.systemPackages = with pkgs; [
+    inputs.nixvim-config.packages.${pkgs.stdenv.hostPlatform.system}.default
     vim
     wget
-    neovim
     less
     bat
     man-db

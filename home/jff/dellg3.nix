@@ -1,7 +1,6 @@
 { config, pkgs, ... }: {
   imports = [
     ../common/core/default.nix
-    ../../neovim.nix
   ];
 
   home.username = "jff";
