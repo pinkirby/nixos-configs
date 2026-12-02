@@ -191,7 +191,16 @@ in
     mouse = true;
     clock24 = true;
     extraConfig = ''
-      set -g status off
+      set -g status on
+      set -g status-left-length 100
+      set -g status-style "fg=#00FF00,bg=default"
+      set -g status-left "  #[bold]#S  #[fg=#00FFFF,nobold]| "
+      set -g status-right "#(date +\"%H:%M %d-%b-%Y\") "
+      set -g window-status-current-format " #[underscore]#W#[nounderscore] "
+      set -g window-status-format " #W "
+
+      set -g status-position top
+
       set -g display-time 2500
       set -g display-panes-time 5000
 
