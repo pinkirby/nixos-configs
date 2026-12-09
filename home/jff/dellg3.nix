@@ -55,7 +55,7 @@
       "super + f" = "alacritty -e lf";
       "super + shift + f" = "bspc node -t \\~fullscreen";
       "super + shift + Left" = "bspc node -s last";
-      "super + shift + l" = "slock";
+      "super + shift + l" = "playerctl pause ; slock";
       "super + shift + m" = "xrandr --output eDP-1-1 --auto --primary --output HDMI-0 --auto --above eDP-1-1 ; feh --bg-fill ${../../monitor_1.png} ${../../monitor_0.png} &";
       "super + shift + k" = "xrandr --output HDMI-0 --mode 1920x1080 --rate 255 --right-of eDP-1-1 ; feh --bg-fill ${../../monitor_1.png} ${../../monitor_0.png} &";
     };
